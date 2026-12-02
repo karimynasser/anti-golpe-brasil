@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Anti-Golpe Brasil</string>
+    <string name="admin_desc">Trava a tela no pânico, na senha de coação ou se o chip for removido, e registra tentativas erradas de desbloqueio.</string>
+</resources>
